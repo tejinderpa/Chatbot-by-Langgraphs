@@ -1,1 +1,7 @@
 streamlit
+langchain-core
+langgraph
+langchain-google-genai
+google-generativeai
+pydantic
+typing-extensions
